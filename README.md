@@ -1,4 +1,7 @@
 # Projet Enedis - GreenTech Solutions
+Application en ligne : https://greentech-dpe.onrender.com
+Vidéo de démonstration : https://youtu.be/MhK_UCrS2GU
+
 
 Application web prête à l'emploi pour **explorer les DPE de l'ADEME** (logements existants et neufs)
 et **prédire l'étiquette DPE et la consommation énergétique** d'un logement, à partir d'un pipeline
