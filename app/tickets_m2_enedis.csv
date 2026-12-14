@@ -1,0 +1,17 @@
+Work Item Type,Title,State,Tags,Description
+Issue,Extraction des DPE via les API ADEME (existants + neufs),Done,Thomas; Données,Fetch paginé des API Data Fair dpe03existant et dpe02neuf (data/extraction.py)
+Issue,Enrichissement météo Open-Meteo par département,Done,Thomas; Données,DJU et températures hiver/été par département (data/meteo.py)
+Issue,ETL : nettoyage imputation et jointure climatique,Done,Thomas; Données,Doublons colonnes communes imputation KNN/mode jointure sur code_departement_ban
+Issue,Modèle de classification de l'étiquette DPE,Done,Meroua; Modèle,Gradient Boosting (existants) + Random Forest (neufs) - notebook et modèle joblib
+Issue,Modèle de régression de la consommation,Done,Thomas; Modèle,Elastic Net sur les variables propriétaire (models/regression_conso.py)
+Issue,Application Streamlit 4 pages (Contexte Exploration Prédiction Modèles),Done,Ryan; Application,Filtres carte interactive graphiques exports PNG/CSV
+Issue,Module de réentraînement du modèle de consommation,Done,Thomas; Application,Réentraînement depuis la page Modèles
+Issue,Conteneurisation Docker de l'application,Done,Ryan; Déploiement,Dockerfile et image greentech-dpe
+Issue,Déploiement de l'application sur Render,Done,Meroua; Déploiement,https://greentech-dpe.onrender.com
+Issue,Vidéo de démonstration (installation locale + fonctionnalités),Done,Meroua; Livrables,Publiée sur YouTube en non répertoriée
+Issue,README du dépôt (installation + liens appli et vidéo),Done,Ryan; Meroua; Livrables,README.md du dépôt m2_enedis
+Issue,Documentation fonctionnelle et documentation technique,Done,Aya; Livrables,docs/doc_fonctionnelle.md et docs/doc_technique.md
+Issue,Rapport d'étude sur les modèles ML,Done,Aya; Livrables,docs/rapport_ML.md
+Issue,Diapo de soutenance,Done,Thomas; Soutenance,docs/soutenance_GreenTech_DPE.pdf
+Issue,Exposer les modèles via une API HTTP,To Do,Pack Expert,Non réalisé : les modèles sont appelés directement comme modules Python
+Issue,Rafraîchir les données via l'API et la date de réception du DPE,To Do,Pack Expert,Non réalisé

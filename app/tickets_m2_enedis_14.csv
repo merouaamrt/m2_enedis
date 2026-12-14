@@ -1,0 +1,15 @@
+Work Item Type,Title,Tags,Description
+Issue,Extraction des DPE via les API ADEME (existants + neufs),Thomas; Données,Fetch paginé des API Data Fair dpe03existant et dpe02neuf (data/extraction.py)
+Issue,Enrichissement météo Open-Meteo par département,Thomas; Données,DJU et températures hiver/été par département (data/meteo.py)
+Issue,ETL : nettoyage imputation et jointure climatique,Thomas; Données,Doublons colonnes communes imputation KNN/mode jointure sur code_departement_ban
+Issue,Modèle de classification de l'étiquette DPE,Meroua; Modèle,Gradient Boosting (existants) + Random Forest (neufs) - notebook et modèle joblib
+Issue,Modèle de régression de la consommation,Thomas; Modèle,Elastic Net sur les variables propriétaire (models/regression_conso.py)
+Issue,Application Streamlit 4 pages (Contexte Exploration Prédiction Modèles),Ryan; Application,Filtres carte interactive graphiques exports PNG/CSV
+Issue,Module de réentraînement du modèle de consommation,Thomas; Application,Réentraînement depuis la page Modèles
+Issue,Conteneurisation Docker de l'application,Ryan; Déploiement,Dockerfile et image greentech-dpe
+Issue,Déploiement de l'application sur Render,Meroua; Déploiement,https://greentech-dpe.onrender.com
+Issue,Vidéo de démonstration (installation locale + fonctionnalités),Meroua; Livrables,Publiée sur YouTube en non répertoriée
+Issue,README du dépôt (installation + liens appli et vidéo),Ryan; Meroua; Livrables,README.md du dépôt m2_enedis
+Issue,Documentation fonctionnelle et documentation technique,Aya; Livrables,docs/doc_fonctionnelle.md et docs/doc_technique.md
+Issue,Rapport d'étude sur les modèles ML,Aya; Livrables,docs/rapport_ML.md
+Issue,Diapo de soutenance,Thomas; Soutenance,docs/soutenance_GreenTech_DPE.pdf
